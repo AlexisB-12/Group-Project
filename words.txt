@@ -1,0 +1,5 @@
+apple
+chair
+sword
+table
+spice
